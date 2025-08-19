@@ -1,0 +1,327 @@
+*{
+    margin:0;
+    font-family:arial;
+    border: border-box;
+}
+
+.navebar{
+    height:60px;
+    background-color: #0f1111;
+    color:white;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+
+}
+
+/**box1**/
+.navlogo{
+    height: 50px;
+    width: 113px;
+}
+.logo{
+    background-image: url("https://logos-world.net/wp-content/uploads/2020/04/Amazon-Emblem.jpg");
+    background-size: cover;
+
+height: 50px;
+width:100%;
+}
+.border:hover{
+    border:1px solid  white;
+}
+
+/**box2**/
+.address1{
+    font-size:12px;
+    color:#cccccc;
+}
+.address2{
+    font-size :14px;
+    color:#FFFFFF;
+
+}
+
+.addicon{
+    display:flex;
+    align-items:center;
+
+}
+/**box3**/
+.navsearch{
+    height: 40px;
+    width: 620px;
+    display:flex;
+    justify-content: space-evenly;
+    border-radius:4px;
+   
+}
+.search-select{
+    width:50px;
+    border-top-left-radius: 4px;
+    border-bottom-left-radius: 4px;
+    border:none;
+    background-color: #e6e6e6;
+}
+
+.search-input{
+    width:100%;
+    font-size: 14px;
+    border:none;
+
+}
+.search-icon{
+    width: 45px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.2rem;
+    background-color: #febd68;
+    border-top-right-radius: 4px;
+    border-bottom-right-radius: 4px;
+    
+}
+.search-icon i{
+    color: #0f1111;
+}
+
+
+/**box4 box5**/
+span{
+    font-size:12px;
+}
+.nav-second{
+    display: inline;
+font-size: 14px;
+font-weight: 700px;
+
+}
+.nav-signin:hover{
+    border:1px solid white;
+    
+}
+.nav-return:hover{
+    border:1px solid white;
+    
+}
+/**box6**/
+.nav-cart{
+    display: inline;
+   font-size: 14px;
+}
+.cart:hover{
+    border:1px solid white;
+}
+.cart i{
+    font-size: 35px;
+
+}
+/***panel***/
+.panel{
+    height: 40px;
+     background-color: #222f3d;
+     color:white;
+     display: flex;
+     align-items: center;
+     justify-content:space-evenly;
+     
+}
+
+.panel-option p{
+    font-size: 14px;
+   margin: 10px;
+    display: inline;
+}
+.panel-option{
+    width:70%;
+}
+i{
+    color: white;
+}
+/**herosection**/
+.hero-section{
+    background-image: url("https://m.media-amazon.com/images/I/81hIlE5xocL._SX3000_.jpg");
+    height: 500px;
+    background-size: cover;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+.hero-msg{
+    background-color: white;
+    color:black;
+    height:40px;
+    display: flex;
+    align-items:center;
+    justify-content:center;
+    font-size: 14px;
+    margin:25px;
+    position:relative;
+    bottom:100px;
+}
+/**shop-section**/
+.shop-section{
+    position:relative;
+    bottom:75px;
+    margin-top:0px;
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:space-evenly;
+    background-color:whitesmoke ;
+   
+}
+
+
+.box{
+height: 400px;
+border: 2px solid black;
+width: 23%;
+background-color: white;
+margin:10px;
+
+}
+.box1-img{
+    height: 320px;
+    background-image:url("https://images-eu.ssl-images-amazon.com/images/G/31/IMG20/Home/2024/Gateway/BTFGW/PCQC/New/1x/final/186x116_Home_furnishings_2._SY116_CB555624324_.jpg") ;
+    background-size: cover;
+   display:flex;
+   align-items: center;
+   justify-content: center;
+}
+
+.box2-img{
+    height: 320px;
+    background-image:url("https://fthmb.tqn.com/--g_FXSTs_FEdjuG27FYKhR2-r4=/2000x1500/filters:fill(auto,1)/appliancesalexeydudoladovGettyImages-171589331-57b37c3c5f9b58b5c2cb819c.jpg") ;
+    background-size: cover;
+   display:flex;
+   align-items: center;
+   justify-content: center; 
+}
+
+.box3-img{
+    height: 320px;
+    background-image:url("https://tse3.mm.bing.net/th/id/OIP.Wx1lbRtkXM9opMKwLxi18gHaHa?rs=1&pid=ImgDetMain&o=7&rm=3") ;
+    background-size: cover;
+   display:flex;
+   align-items: center;
+   justify-content: center;
+}
+
+.box4-img{
+    height: 320px;
+    background-image:url("https://m.media-amazon.com/images/I/81divbeXJIL.jpg") ;
+    background-size: cover;
+   display:flex;
+   align-items:center;
+   justify-content: center;
+}
+
+.box5-img{
+    height: 320px;
+    background-image:url("https://tse3.mm.bing.net/th/id/OIP.qPdHKWa325wazqtTr_8KtAHaHa?rs=1&pid=ImgDetMain&o=7&rm=3") ;
+    background-size: cover;
+   display:flex;
+   align-items:center;
+   justify-content: center;
+}
+.box6-img{
+    height: 320px;
+    background-image:url("https://tse1.mm.bing.net/th/id/OIP.foq3G9ZGCI13CEt8QqmlzgHaHa?w=1024&h=1024&rs=1&pid=ImgDetMain&o=7&rm=3") ;
+    background-size: cover;
+   display:flex;
+   align-items:center;
+   justify-content: center;
+}
+.box7-img{
+    height: 320px;
+    background-image:url("https://images-na.ssl-images-amazon.com/images/G/01/launchpad/2023/Gateway/January/DesktopQuadCat_372x232_home_B08RCCP3HV_01.23._SY232_CB619238939_.jpg") ;
+    background-size: cover;
+   display:flex;
+   align-items:center;
+   justify-content: center;
+   
+}
+.box8-img{
+    height: 300px;
+    background-image:url("https://tse2.mm.bing.net/th/id/OIP.8W6YFSWe50JlpP2LJROR3AHaHa?w=1000&h=1000&rs=1&pid=ImgDetMain&o=7&rm=3") ;
+    background-size:cover;
+   display:flex;
+   align-items:center;
+   justify-content: center;
+     
+}
+H2{
+    font-size: 21px;
+    margin-left: 10px;
+
+}
+.shop-section p{
+    font-size:13px;
+    margin-left:10px;
+}
+
+
+/**footer**/
+
+.foot-panel1{
+    background-color: #37475a;
+    color:white;
+    height: 50px;
+    display: flex;
+    justify-content:center;
+    align-items: center;
+    font-size:13px;
+    margin-top:0px;
+}
+
+
+
+.foot-panel2{
+    background-color: #222f3d;
+    color:white;
+    height: 300px;
+    display:flex;
+    justify-content: space-evenly;
+}
+
+ul{
+    margin-top: 10px;
+}
+
+ul a{
+    display:block;
+    font-size: 14px;
+    color:#dddddd;
+    margin-top:10px;
+}
+
+.foot-panel3{
+    background-color: #222f3d;
+    height: 70px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    
+}
+
+.foot-logo{
+    background-image: url("https://logos-world.net/wp-content/uploads/2020/04/Amazon-Emblem.jpg");
+    height: 30px;
+    width: 75px;
+    background-size: cover;
+}
+
+.foot-panel4{
+    background-color: #0f1111;
+    height: 80px;
+    font-size:12px;
+    color:#dddddd;
+    text-align: center;
+}
+
+.pages{
+    padding-top: 25px;
+}
+
+.copyright{
+    padding-top: 5px;
+}
